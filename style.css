@@ -1,0 +1,183 @@
+:root {
+    --ink: #1b2a2a;
+    --muted: #4d5f5f;
+    --teal: #0f5c5c;
+    --mint: #e6f1ee;
+    --paper: #fbfdfc;
+    --amber: #e0a526;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Public Sans", Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+.wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+/* Header */
+.hero {
+    background: var(--teal);
+    color: #fff;
+    padding: 3.5rem 0 2rem;
+    border-bottom: 6px solid var(--amber);
+}
+
+.role {
+    margin: 0 0 0.5rem;
+    color: #cfe6e1;
+    font-weight: 600;
+}
+
+.hero h1 {
+    margin: 0 0 0.75rem;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: clamp(2.5rem, 8vw, 4rem);
+    line-height: 1.1;
+}
+
+.intro {
+    margin: 0 0 1.75rem;
+    max-width: 34rem;
+    font-size: 1.15rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    border-bottom-color: var(--amber);
+}
+
+/* Sections */
+section {
+    padding: 2.5rem 0 0.5rem;
+}
+
+h2 {
+    margin: 0 0 1rem;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 1.9rem;
+    color: var(--teal);
+}
+
+h3 {
+    margin: 1.5rem 0 0.25rem;
+    font-size: 1.1rem;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+/* Skills */
+.chips {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.chips li {
+    background: var(--mint);
+    color: var(--teal);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+}
+
+/* Experience */
+.job {
+    border-left: 4px solid var(--teal);
+    padding-left: 1.25rem;
+}
+
+.job h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.job ul {
+    padding-left: 1.2rem;
+    margin: 0;
+}
+
+.job li {
+    margin-bottom: 0.4rem;
+}
+
+/* Contact */
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-list li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--mint);
+}
+
+.contact-list span {
+    display: inline-block;
+    min-width: 5.5rem;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+a {
+    color: var(--teal);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--amber);
+    outline-offset: 2px;
+}
+
+/* Footer */
+footer {
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+    background: var(--mint);
+    color: var(--muted);
+    text-align: center;
+}
+
+footer p {
+    margin: 0
+}
